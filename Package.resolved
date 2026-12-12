@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/NordicSemiconductor/IOS-CoreBluetooth-Mock.git",
       "state" : {
-        "revision" : "500b23852e7d46b63ef8e2a826c2b6f3f6ed50ef",
-        "version" : "0.18.0"
+        "revision" : "b1d15e13b3c10b86a61ec3995a621b2c63b857d7",
+        "version" : "1.1.2"
       }
     },
     {
